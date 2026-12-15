@@ -33,20 +33,17 @@ KERNELDEPENDENCIES
 OPTIONS
     name: Elf-Hack
     description: Enable elf-hack build option support to improve startup process (can cause failed installs)
-    active: false
     dependencies:
     kernelDependencies:
 
     name: Curl
     description: Enable curl support
-    active: false
     dependencies:
         @NetworkingLibraries-Main:Curl>=8.2.1
     kernelDependencies:
 
     name: Doxygen
     description: Enable doxygen support
-    active: false
     dependencies:
         @Utilities-Main:Doxygen>=1.9.7
     kernelDependencies:
@@ -60,39 +57,34 @@ OPTIONS
 
     name: Liboauth
     description: Enable liboauth support
-    active: false
     dependencies:
         @BaseLibraries-Main:Liboauth>=1.0.3
     kernelDependencies:
 
     name: Pciutils
     description: Enable pciutils support
-    active: false
     dependencies:
         @Utilities-Main:Pciutils>=3.10.0
     kernelDependencies:
 
     name: Valgrind
     description: Enable valgrind support
-    active: false
     dependencies:
         @Utilities-Main:Valgrind>=3.21.0
     kernelDependencies:
 
     name: Wget
     description: Enable wget support
-    active: false
     dependencies:
         @NetworkingSoftwares-Main:Wget>=1.21.4
     kernelDependencies:
 
     name: Wireless-Tools
     description: Enable wireless-tools support
-    active: false
     dependencies:
         @NetworkingSoftwares-Main:Wireless-Tools>=29.0.0
     kernelDependencies:
 
 UNIQUEDEPENDENCIES
-UNIQUEOPTIONS
+OPTIONGROUPS
 ALLOWCODEPENDENCIES

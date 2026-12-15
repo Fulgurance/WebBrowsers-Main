@@ -16,11 +16,10 @@ KERNELDEPENDENCIES
 OPTIONS
     name: Libevent
     description: Enable libevent support
-    active: false
     dependencies:
         @NetworkingLibraries-Main:Libevent>=2.1.12
     kernelDependencies:
 
 UNIQUEDEPENDENCIES
-UNIQUEOPTIONS
+OPTIONGROUPS
 ALLOWCODEPENDENCIES
