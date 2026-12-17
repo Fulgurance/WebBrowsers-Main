@@ -42,7 +42,10 @@ class Target < ISM::Software
 
         runPythonCommand(   arguments:      "./mach configure",
                             path:           buildDirectoryPath,
-                            environment:    {   "PATH" => "${LLVM_DIR}/bin:$PATH"})
+                            environment:    {   "CC" => "${LLVM_DIR}/bin/clang",
+                                                "CXX" => "${LLVM_DIR}/bin/clang++",
+                                                "CLANG_PATH" => "${LLVM_DIR}/bin/clang",
+                                                "LIBCLANG_PATH" => "${LLVM_DIR}/lib"})
     end
 
     def build
@@ -50,7 +53,10 @@ class Target < ISM::Software
 
         runPythonCommand(   arguments:      "./mach build",
                             path:           buildDirectoryPath,
-                            environment:    {   "PATH" => "${LLVM_DIR}/bin:$PATH"})
+                            environment:    {   "CC" => "${LLVM_DIR}/bin/clang",
+                                                "CXX" => "${LLVM_DIR}/bin/clang++",
+                                                "CLANG_PATH" => "${LLVM_DIR}/bin/clang",
+                                                "LIBCLANG_PATH" => "${LLVM_DIR}/lib"})
     end
     
     def prepareInstallation
@@ -59,7 +65,10 @@ class Target < ISM::Software
         runPythonCommand(   arguments:      "./mach install",
                             path:           buildDirectoryPath,
                             environment:    {   "DESTDIR" => "#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}",
-                                                "PATH" => "${LLVM_DIR}/bin:$PATH"})
+                                                "CC" => "${LLVM_DIR}/bin/clang",
+                                                "CXX" => "${LLVM_DIR}/bin/clang++",
+                                                "CLANG_PATH" => "${LLVM_DIR}/bin/clang",
+                                                "LIBCLANG_PATH" => "${LLVM_DIR}/lib"})
 
         makeDirectory("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}usr/share/applications")
 
