@@ -4,8 +4,8 @@ class Target < ISM::Software
         super
 
         mozconfigData = <<-CODE
-        ac_add_options --host=#{Ism.settings.systemTarget}
-        ac_add_options --target=#{Ism.settings.systemTarget}
+        ac_add_options --host=#{systemTarget}
+        ac_add_options --target=#{systemTarget}
         ac_add_options --disable-bootstrap
         ac_add_options #{option("Wireless-Tools") ? "--enable-necko-wifi" : "--disable-necko-wifi"}
         ac_add_options --enable-pulseaudio
@@ -64,13 +64,13 @@ class Target < ISM::Software
 
         runPythonCommand(   arguments:      "./mach install",
                             path:           buildDirectoryPath,
-                            environment:    {   "DESTDIR" => "#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}",
+                            environment:    {   "DESTDIR" => "#{builtSoftwareDirectoryPath}#{rootPath}",
                                                 "CC" => "${LLVM_DIR}/bin/clang",
                                                 "CXX" => "${LLVM_DIR}/bin/clang++",
                                                 "CLANG_PATH" => "${LLVM_DIR}/bin/clang",
                                                 "LIBCLANG_PATH" => "${LLVM_DIR}/lib"})
 
-        makeDirectory("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}usr/share/applications")
+        makeDirectory("#{builtSoftwareDirectoryPath}#{rootPath}usr/share/applications")
 
         firefoxData = <<-CODE
         [Desktop Entry]
@@ -86,12 +86,12 @@ class Target < ISM::Software
         MimeType=text/xml;text/mml;text/html;application/xhtml+xml;application/vnd.mozilla.xul+xml;x-scheme-handler/http;x-scheme-handler/https;
         StartupNotify=true
         CODE
-        fileWriteData("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}usr/share/applications/firefox.desktop",firefoxData)
+        fileWriteData("#{builtSoftwareDirectoryPath}#{rootPath}usr/share/applications/firefox.desktop",firefoxData)
 
-        makeDirectory("#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}usr/share/pixmaps")
+        makeDirectory("#{builtSoftwareDirectoryPath}#{rootPath}usr/share/pixmaps")
 
         makeLink(   target: "/usr/lib/firefox/browser/chrome/icons/default/default128.png",
-                    path:   "#{builtSoftwareDirectoryPath}#{Ism.settings.rootPath}usr/share/pixmaps/firefox.png",
+                    path:   "#{builtSoftwareDirectoryPath}#{rootPath}usr/share/pixmaps/firefox.png",
                     type:   :symbolicLinkByOverwrite)
     end
 
