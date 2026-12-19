@@ -11,7 +11,7 @@ DESCRIPTION
 WEBSITE
      http://links.twibright.com
 DEPENDENCIES
-        @SystemBase-Main:SystemBase>=0.2.0
+    @SystemBase-Main:SystemBase>=0.2.0
 OPTIONS
     name: Libevent
     description: Enable libevent support
