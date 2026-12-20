@@ -26,7 +26,7 @@ DEPENDENCIES
     @Archivers-Main:Zip>=3.0.0
     @BaseLibraries-Main:Icu>=73.2.0
     @NetworkingLibraries-Main:Libevent>=2.1.12
-    @MultimediaLibraries-Main:Libvpx>=1.13.0(Nasm)
+    @MultimediaLibraries-Main:Libvpx>=1.13.0
     @NetworkingLibraries-Main:Libwebp>=1.3.1
     @ProgrammingTools-Main:Nasm>=2.16.1
 OPTIONS
