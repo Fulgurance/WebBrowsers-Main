@@ -70,3 +70,20 @@ OPTIONS
     description: Enable wireless-tools support
     dependencies:
         @NetworkingSoftwares-Main:Wireless-Tools>=29.0.0
+ALLOWEDLOCALTOOLS
+    name: Mach
+    type: Script
+    interpreter: Python
+    location: Source
+    path: mach
+    phases: Configure Build PrepareInstallation
+ALLOWEDARGUMENTS
+    tool: Mach
+    sequence: configure
+    phases: Configure
+    tool: Mach
+    sequence: build
+    phases: Build
+    tool: Mach
+    sequence: install
+    phases: PrepareInstallation

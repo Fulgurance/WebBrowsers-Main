@@ -3,9 +3,10 @@ class Target < ISM::Software
     def configure
         super
 
-        runConfigureCommand(arguments:  "--prefix=/usr  \
-                                    --mandir=/usr/share/man",
-                        path:       buildPath)
+        runLocalTool(name: "Configure",
+                     arguments: "--prefix=/usr  \
+                                 --mandir=/usr/share/man",
+                     path: buildPath)
     end
 
     def build
