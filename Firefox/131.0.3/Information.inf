@@ -23,7 +23,7 @@ DEPENDENCIES
     @Archivers-Main:Unzip>=6.0.0
     @Archivers-Main:Zip>=3.0.0
     @BaseLibraries-Main:Icu>=73.2.0
-    @NetworkingLibraries-Main:Libevent>=2.1.12
+    @NetworkingLibraries-Main:Libevent>=2.1.12-stable
     @MultimediaLibraries-Main:Libvpx>=1.13.0
     @NetworkingLibraries-Main:Libwebp>=1.3.1
     @ProgrammingTools-Main:Nasm>=2.16.01

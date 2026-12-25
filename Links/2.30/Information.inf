@@ -1,7 +1,7 @@
 NAME
     Links
 VERSION
-    2.29.0
+    2.30
 ARCHITECTURES
     x86_64
 DESCRIPTION
@@ -14,7 +14,7 @@ OPTIONS
     name: Libevent
     description: Enable libevent support
     dependencies:
-        @NetworkingLibraries-Main:Libevent>=2.1.12
+        @NetworkingLibraries-Main:Libevent>=2.1.12-stable
 ALLOWEDLOCALTOOLS
     name: Configure
     type: Script
