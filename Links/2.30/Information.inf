@@ -10,10 +10,19 @@ WEBSITE
      http://links.twibright.com
 DEPENDENCIES
     @SystemBase-Main:SystemBase>=0.2.0
+BUILDDEPENDENCIES
+    @SystemBase-Main:SystemBase>=0.2.0
+    @Shells-Main:Bash
+    @ProgrammingTools-Main:Binutils
+    @Utilities-Main:Coreutils
+    @ProgrammingTools-Main:Gcc
+    @ProgrammingTools-Main:Make
 OPTIONS
     name: Libevent
     description: Enable libevent support
     dependencies:
+        @NetworkingLibraries-Main:Libevent>=2.1.12-stable
+    buildDependencies:
         @NetworkingLibraries-Main:Libevent>=2.1.12-stable
 ALLOWEDLOCALTOOLS
     name: Configure

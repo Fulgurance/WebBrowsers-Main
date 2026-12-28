@@ -4,8 +4,8 @@ class Target < ISM::Software
         super
 
         mozconfigData = <<-CODE
-        ac_add_options --host=#{systemTarget}
-        ac_add_options --target=#{systemTarget}
+        ac_add_options --host=#{triplet}
+        ac_add_options --target=#{triplet}
         ac_add_options --disable-bootstrap
         ac_add_options #{option(name: "Wireless-Tools") ? "--enable-necko-wifi" : "--disable-necko-wifi"}
         ac_add_options --enable-pulseaudio
